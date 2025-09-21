@@ -1,0 +1,149 @@
+body{margin:0;font-family:system-ui,sans-serif;overflow:hidden; background-color: white;}
+#viewer{width:100vw;height:100vh;background:#ffff}
+
+/* --- barre d’outils --- */
+#toolbar{position:absolute;top:15px;left:15px;z-index:1000;
+         background:rgba(255,255,255,.9);border-radius:6px;display:flex}
+#toolbar button{width:36px;height:36px;border:none;margin:4px;
+                background:#007bff;color:#fff;font-size:20px;cursor:pointer}
+#toolbar button:hover{background:#0056b3}
+
+.coord-btn{
+    width:32px;height:32px;               /*  ← taille explicite   */
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23333' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 12 2.5zm0 17a7.5 7.5 0 1 1 7.5-7.5 7.51 7.51 0 0 1-7.5 7.5z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") center/60% no-repeat;
+    border-radius:50%;border:none;cursor:pointer;
+  }
+  .coord-on{box-shadow:0 0 0 2px #28a745 inset}
+
+/* --- tags --- */
+.tag{width:36px;height:36px;background:#fff;border:3px solid #e91e63;
+     border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer;
+     transform:translate(-50%,-50%);position:absolute;z-index:500;
+     pointer-events:auto;display:flex;align-items:center;justify-content:center;
+     transition:all 0.2s ease;}
+
+.tag:hover{
+     transform:translate(-50%,-50%) scale(1.1);
+     box-shadow:0 4px 12px rgba(0,0,0,.4);
+     border-color:#c2185b;}
+
+.tag-icon{
+     font-size:18px;
+     color:#e91e63;
+     line-height:1;
+     user-select:none;
+     pointer-events:none;}
+
+.tag:hover .tag-icon{
+     color:#c2185b;}
+
+/* Fallback for tags without icons */
+.tag:not(:has(.tag-icon)){
+     background:#e91e63;}
+
+/* --- sidebar --- */
+#sidebar{position:fixed;top:0;right:-400px;width:380px;height:100%;
+         background:#fff;box-shadow:-3px 0 10px rgba(0,0,0,.4);
+         transition:right .25s ease-in-out;padding:20px 16px;overflow-y:auto;
+         z-index:1200}
+#sidebar.open{right:0}
+#closeSidebar{position:absolute;top:12px;left:12px;border:none;
+             background:none;font-size:28px;cursor:pointer}
+/* style OpenSeadragon par défaut = .openseadragon-button { width:32px;height:32px } */
+.coord-btn{
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23333' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 12 2.5zm0 17a7.5 7.5 0 1 1 7.5-7.5 7.51 7.51 0 0 1-7.5 7.5z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") no-repeat center/60%;
+    border-radius:50%;
+  }
+  .coord-on{box-shadow:0 0 0 2px #28a745 inset}   /* visuel “actif” */
+  
+  .jump { cursor:pointer; color:#007bff; }
+.jump:hover { text-decoration:underline; }
+
+/* ───────── NAVIGATION SIDEBAR ───────── */
+#navSidebar{
+    position:fixed; left:0; top:0;
+    width:260px;                     /* + large */
+    height:100%;
+    background:#fafafa;
+    border-right:1px solid #d0d0d0;
+    box-shadow:2px 0 4px rgba(0,0,0,.05);
+    padding:14px 10px;               /* padding interne */
+    z-index:1200;
+    font-family:system-ui,sans-serif; font-size:15px;
+  }
+  
+  .nav-title{
+    margin:4px 8px 12px;
+    font-size:17px; font-weight:600; color:#333;
+  }
+  
+  /* ----- tree list ----- */
+  #dziTree, #dziTree ul{
+    list-style:none; margin:0; padding-left:18px; position:relative;
+  }
+  #dziTree li{
+    padding:4px 6px;
+    border-radius:4px;
+    position:relative; cursor:pointer;
+    color:#444;
+  }
+  #dziTree li:hover{
+    background:#e9f2ff; color:#0d6efd;
+  }
+  
+  /* lignage */
+  #dziTree li::before{              /* verticale */
+    content:""; position:absolute; top:0; left:0;
+    width:0; height:100%;
+    border-left:1px solid #c4c4c4;
+  }
+  #dziTree li::after{               /* horizontale */
+    content:""; position:absolute; top:1.05em; left:0;
+    width:11px; border-top:1px solid #c4c4c4;
+  }
+  
+  /* élément actif */
+  #dziTree li.active{
+    background:#dbe9ff; color:#0d6efd; font-weight:600;
+  }
+  
+  /* ───────── viewer décalé ───────── */
+  #viewer{
+    position:absolute; left:260px; top:0;
+    width:calc(100vw - 260px); height:100vh;
+    background:#fff;          /* fond clair */
+  }
+
+  /* Bouton ℹ dans toolbar */
+.info-tool-button {
+    width:32px; height:32px;
+    background:#fff; color:#333;
+    font-size:18px; line-height:32px;
+    text-align:center; border:none;
+    cursor:pointer;
+  }
+.info-tool-button:hover {
+    background:#e9ecef;
+}
+
+/* --- barre de navigation gauche (inchangé) --- */
+#navSidebar{ width:260px; /* … */ }
+
+/* --- panneau info pleine largeur --- */
+#infoOverlay{
+  position:fixed;
+  left:260px;              /* colle au bord de la nav */
+  top:0;
+  width:calc(100vw - 260px);
+  height:100vh;
+  background:#fff;
+  overflow:auto;
+  box-shadow:-3px 0 8px rgba(0,0,0,.25);
+  z-index:1500;
+  display:none;            /* masqué par défaut */
+}
+#infoOverlay .closeInfo{
+  position:absolute; top:12px; right:16px;
+  font-size:28px; border:none; background:none; cursor:pointer;
+}
+

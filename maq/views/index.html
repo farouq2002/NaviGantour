@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Maquette Gantour</title>
+
+  <!-- Feuille de style générale -->
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- OpenSeadragon -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.0.0/openseadragon.min.js"></script>
+</head>
+<body>
+
+  <!-- =========================================
+       NAVIGATION (nouvelle barre à gauche)
+  ========================================== -->
+  <aside id="navSidebar">
+    <img src="/logo/logo.png" height="40"/>
+    <h3 class="nav-title">Maquette Interactive</h3>
+    <ul id="dziTree"><!-- rempli dynamiquement dans viewer.js --></ul>
+  </aside>
+
+  <!-- =========================================
+       Panneau d’informations (déjà existant)
+  ========================================== -->
+  <aside id="sidebar">
+    <button id="closeSidebar">×</button>
+    <div id="sidebarContent"></div>
+  </aside>
+
+
+
+  <!-- =========================================
+       Visionneuse DeepZoom
+  ========================================== -->
+  <div id="viewer"></div>
+
+  <div id="infoOverlay">
+    <button class="closeInfo">×</button>
+    <div id="infoContent"></div>
+  </div>
+
+  
+
+  <!-- Script principal -->
+  <script src="/viewer.js"></script>
+</body>
+</html>

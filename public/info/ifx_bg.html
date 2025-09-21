@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carreau Industriel – Fiche Technique</title>
+  <style>
+    :root{
+      --accent:#8c4cff;
+      --accent-light:#f0ecff;
+      --text:#222;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:#fafafa;color:var(--text);line-height:1.4}
+    header{background:var(--accent);color:#fff;padding:1.2rem 2rem;}
+    h1{margin:0;font-size:1.8rem;letter-spacing:.5px}
+    main{padding:2rem;max-width:1200px;margin:auto}
+
+    /* ------------ Collapsibles -------------*/
+    details{background:#fff;border:1px solid #ddd;border-radius:8px;margin-bottom:1.4rem;box-shadow:0 2px 4px rgba(0,0,0,.08);overflow:hidden}
+    summary{list-style:none;cursor:pointer;padding:1.1rem 1.5rem;font-weight:600;font-size:1.05rem;display:flex;align-items:center;gap:.6rem;user-select:none}
+    summary::marker,summary::-webkit-details-marker{display:none}
+    summary span.chevron{transition:.25s transform ease}
+    details[open] summary span.chevron{transform:rotate(90deg)}
+
+    section.content{padding:1rem 1.8rem 2rem 1.8rem}
+
+    /* ------------ Tables -------------*/
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{border:1px solid #ccc;padding:.45rem .6rem;text-align:center}
+    th{background:var(--accent-light);font-weight:600}
+    caption{caption-side:top;padding:.4rem;font-weight:700;color:var(--accent)}
+
+    @media(max-width:800px){
+      table{font-size:.80rem}
+      main{padding:1.2rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fiche Technique – Carreau Industriel (IFX_BG)</h1>
+  </header>
+  <main>
+    <!-- Machines KOCH -->
+    <details>
+      <summary><span class="chevron">▶</span> Machines – Installation <strong>KOCH</strong></summary>
+      <section class="content">
+        <table>
+          <caption>Caractéristiques des Machines KOCH</caption>
+          <tr>
+            <th> </th>
+            <th>Roue Pelle</th>
+            <th>Stacker</th>
+            <th>Grattoir</th>
+            <th>Chariot Verseur</th>
+            <th>Transbordeur</th>
+          </tr>
+          <tr><td>Débit</td><td>3000 t/h</td><td>1000 t/h</td><td>—</td><td>1000 t/h</td><td>—</td></tr>
+          <tr><td>Contenu du godet</td><td>650 L</td><td colspan="4">—</td></tr>
+          <tr><td>Nombre de toures</td><td>6.25 tr/min</td><td colspan="4">—</td></tr>
+          <tr><td>Temps de déversement</td><td>1.6 s</td><td colspan="4">—</td></tr>
+          <tr><td>Puissance nécessaire</td><td>88 kW</td><td>—</td><td>15 kW</td><td>155 kW</td><td>8 × 6.6 kW</td></tr>
+          <!-- … autres lignes abrégées … -->
+        </table>
+      </section>
+    </details>
+
+    <!-- Convoyeurs KOCH -->
+    <details>
+      <summary><span class="chevron">▶</span> Convoyeurs – Installation <strong>KOCH</strong></summary>
+      <section class="content">
+        <table>
+          <caption>Caractéristiques des Convoyeurs KOCH</caption>
+          <tr>
+            <th>Transporteur</th><th>Bande (mm)</th><th>Entr'axe (m)</th><th>Débit (t/h)</th><th>Hauteur (m)</th><th>Vitesse (m/s)</th><th>Matériaux</th><th>Granulométrie (mm)</th><th>Puissance absorbée (kW)</th><th>Puissance recommandée (kW)</th><th>Longueur bande (m)</th>
+          </tr>
+          <tr><td>T1</td><td>1000</td><td>1956.8</td><td>1200</td><td>0.93</td><td>3.5</td><td>Épierré</td><td>0 – 90</td><td>288</td><td>310</td><td>3950</td></tr>
+          <!-- … lignes abrégées … -->
+        </table>
+      </section>
+    </details>
+
+    <!-- Convoyeurs KRUPP -->
+    <details>
+      <summary><span class="chevron">▶</span> Convoyeurs – Installation <strong>KRUPP</strong></summary>
+      <section class="content">
+        <table>
+          <caption>Caractéristiques des Convoyeurs KRUPP</caption>
+          <tr>
+            <th>Transporteur</th><th>Bande (mm)</th><th>Entr'axe (m)</th><th>Débit (t/h)</th><th>Dénivelation (m)</th><th>Vitesse (m/s)</th><th>Matériaux</th><th>Granulométrie (mm)</th><th>Puissance absorbée (kW)</th><th>Puissance recommandée (kW)</th><th>Longueur bande (m)</th>
+          </tr>
+          <tr><td>B0</td><td>1200</td><td>—</td><td>1400</td><td>-6.26</td><td>3</td><td>Épierré</td><td>0 – 90</td><td>21</td><td>45</td><td>—</td></tr>
+          <!-- … -->
+        </table>
+      </section>
+    </details>
+
+    <!-- Machines KRUPP -->
+    <details>
+      <summary><span class="chevron">▶</span> Machines – Installation <strong>KRUPP</strong></summary>
+      <section class="content">
+        <table >
+            <tbody><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.3">ROUE PELLE</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.85">STACKER</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=96.7">GRATTEUR</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.03">CHARIOT VERSEUR</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=94.15">TRANSBORDEUR</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=96.7">Débit</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=85.05">3000 t/h</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=95.07">Débit</td><td style="background-color: rgba(229, 115, 115, 0.040000000000000036)" title="Character Accurarcy=80.62">1000 th</td><td style="background-color: rgba(229, 115, 115, 0.06999999999999995)" title="Character Accurarcy=70.3">Entraxe</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=84.58">15,012 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=95.78">Débit</td><td style="background-color: rgba(229, 115, 115, 0.020000000000000018)" title="Character Accurarcy=89.8">1000 t/h</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.34">Ecartement des rails</td><td style="background-color: rgba(229, 115, 115, 0.06000000000000005)" title="Character Accurarcy=73.62">13 m</td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.13">Contenu du godet</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.33">650 litres</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=84.15">Longueur de la flèche</td><td style="background-color: rgba(229, 115, 115, 0.020000000000000018)" title="Character Accurarcy=90.72">38,265 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=97.29">Longueur</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=83.48">16,512 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.11">Largeur de bande</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.51">1600 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.14">Ecartement des roues</td><td style="background-color: rgba(229, 115, 115, 0.020000000000000018)" title="Character Accurarcy=88.35">54,100 m</td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.25">Nombre de toures</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=91.96">6.25 t/mn</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.03">Angle de pivotement</td><td style="background-color: rgba(229, 115, 115, 0.06000000000000005)" title="Character Accurarcy=73.59">190</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.81">Vitesse</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=95.06">11.94 m/mn</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.17">Ecartement des rails</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.85">Nombres de roues</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.9">16</td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.28">Temps de déversement</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.82">1.6</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.62">Vitesse de pivotement</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=84.93">10 m/mn</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=96.5">Angle d'inclinaison</td><td style="background-color: rgba(229, 115, 115, 0.07999999999999996)" title="Character Accurarcy=68.06">30" 45°</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.14">Ecartement de support</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=95.09">21,5 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.85">Roues entrainées</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.71">8</td></tr><tr><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=93.31">Puissance nécessaire</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.02">88 Kw</td><td style="background-color: rgba(229, 115, 115, 0.040000000000000036)" title="Character Accurarcy=81.14">Inclinaison de flèche</td><td style="background-color: rgba(229, 115, 115, 0.030000000000000027)" title="Character Accurarcy=84.27">17*28' 13" 14*28' 52</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=94.71">Puissance recommandée</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.67">15 Kw</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.67">Hauteur de rejet</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.08">11,065</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.73">Puissance de moteur</td><td style="background-color: rgba(229, 115, 115, 0.06000000000000005)" title="Character Accurarcy=75.02">8 x 6.6 Kw</td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.18">Ecartement des rails</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=96.31">49 m</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.78">Hauteur de rejet</td><td style="background-color: rgba(229, 115, 115, 0.050000000000000044)" title="Character Accurarcy=76.21">17.150m</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=97.78">Puissance de bande</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.45">155 Kw</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.12">Longueur</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=95.75">55 m</td><td style="background-color: rgba(229, 115, 115, 0.020000000000000018)" title="Character Accurarcy=90.37">Puissance du moteur de flèche</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.18">55 Kw</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.75">Vitesse de translation</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=97.31">1.5 et 15 m/mn</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.37">Puissance de pivotement</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.64">4Kw</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=94.62">Puissance nécessaire</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=95.34">40 kw</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.7">Puissance du moteur de translation</td><td style="background-color: rgba(229, 115, 115, 0.010000000000000009)" title="Character Accurarcy=94.1">6x 7.5 Kw</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.75">Vitesse de la bande</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=99.63">3.5 m/s</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.31">Vitesse de translation</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=97.47">30 m/mn</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr><tr><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=98.98">Ecartement des rails</td><td style="background-color: rgba(229, 115, 115, 0)" title="Character Accurarcy=96.59">6</td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td><td style="background-color: rgba(229, 115, 115, -0.010000000000000009)" title="Character Accurarcy=0"></td></tr></tbody>
+        </table>
+          
+      </section>
+    </details>
+  </main>
+
+  <script>
+    /* rotation de la flèche dans <summary> */
+    document.querySelectorAll('details').forEach(det=>{
+      det.addEventListener('toggle',()=>{
+        const chev=det.querySelector('summary .chevron');
+        if(chev) chev.textContent = det.open ? '▼' : '▶';
+      });
+    });
+  </script>
+</body>
+</html>

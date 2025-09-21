@@ -1,43 +1,6 @@
 /* ╔═══ 0) NAV_TREE : vues, tags et pages d’infos ═══════════════════╗
    Chaque nœud :
-   ─ l  /* ╔═══ 4) Pl  /* ╔═══ 4) Placement d'un tag ════════════════════════════════════════╗ */
-  function placeTag(tag) {
-    const el = document.createElement('div');
-    el.className = 'tag';
-    el.title = tag.label;
-    
-    // Add icon to the tag if available
-    if (tag.icon) {
-      el.innerHTML = `<i class="${tag.icon} tag-icon"></i>`;
-    }
-    
-    el.addEventListener('pointerdown', OpenSeadragon.cancelEvent);
-    el.addEventListener('click', e => {
-      OpenSeadragon.cancelEvent(e);
-      openSidebar(tag);
-    });
-  
-    const vp = viewer.viewport.imageToViewportCoordinates(
-      new OpenSeadragon.Point(tag.x, tag.y)
-    );
-    viewer.addOverlay({ element: el, location: vp,
-                        placement: OpenSeadragon.Placement.CENTER });
-  }════════════════════════════════════════╗ */
-  function placeTag(tag) {
-    const el = document.createElement('div');
-    el.className = 'tag';
-    el.title = tag.label;
-    
-    // Add icon to the tag if available
-    if (tag.icon) {
-      el.innerHTML = `<i class="${tag.icon} tag-icon"></i>`;
-    }
-    
-    el.addEventListener('pointerdown', OpenSeadragon.cancelEvent);
-    el.addEventListener('click', e => {
-      OpenSeadragon.cancelEvent(e);
-      openSidebar(tag);
-    });exte dans le menu
+   ─ label   : texte dans le menu
    ─ dzi?    : fichier Deep Zoom pour une vue
    ─ page?   : page HTML « info » pour ce nœud
    ─ x/y?    : coordonnées si c’est un tag à placer
@@ -52,7 +15,6 @@
       dzi   : '/dzi/benguerir.dzi',
       page  : '/info/benguerir.html',
       x     : 2957.84,  y : 978.92,
-      icon  : 'fas fa-industry', // Industrie minière
       html  : '<h2 class="jump">Gisement Benguerir</h2><p>Capacité d\'extraction : 4,6 MTsm/an</p>',
       children : [
         {
@@ -60,7 +22,6 @@
           dzi   : 'dzi/IFX_BG.dzi',
           page  : '/info/ifx_bg.html',
           x     : 3256.35, y : 12515.22,
-          icon  : 'fas fa-train', // Train
           html  : '<h2>Chargement de Trains</h2><p>…</p>'
         },
         {
@@ -68,7 +29,6 @@
             dzi   : 'dzi/IFX_BG.dzi',
             page  : '/info/ifx_bg.html',
             x     : 4901.43, y: 11853.35,
-            icon  : 'fas fa-filter', // Filtrage/Criblage
             html  : '<h2>Criblage</h2><p>…</p>'
           },
           {
@@ -76,7 +36,6 @@
             dzi   : 'dzi/IFX_BG.dzi',
             page  : '/info/ifx_bg.html',
             x     : 6065.90, y: 9431.89,
-            icon  : 'fas fa-hammer', // Traitement/Concassage
             html  : '<h2>Epiérrage</h2><p>…</p>'
           },
         {
@@ -84,14 +43,12 @@
           dzi   : '/dzi/laverie_bg.dzi',
           page  : '/info/laverie.html',
           x     : 8901.13, y : 13472.97,
-          icon  : 'fas fa-tint', // Eau/Lavage
           html  : '<h2 class="jump">Laverie</h2><p>…</p>',
           
         },
         {
             label : 'Parc Solaire',
             x     : 3284.56, y: 10884.20,
-            icon  : 'fas fa-solar-panel', // Panneaux solaires
             html  : '<h2 class="jump">Parc Solaire</h2><p>Capacité : 64 MW/an</p>',
         }
       ]

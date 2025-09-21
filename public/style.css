@@ -16,30 +16,10 @@ body{margin:0;font-family:system-ui,sans-serif;overflow:hidden; background-color
   .coord-on{box-shadow:0 0 0 2px #28a745 inset}
 
 /* --- tags --- */
-.tag{width:36px;height:36px;background:#fff;border:3px solid #e91e63;
-     border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer;
+.tag{width:18px;height:18px;background:#e91e63;border:2px solid #fff;
+     border-radius:50%;box-shadow:0 0 6px rgba(0,0,0,.5);cursor:pointer;
      transform:translate(-50%,-50%);position:absolute;z-index:500;
-     pointer-events:auto;display:flex;align-items:center;justify-content:center;
-     transition:all 0.2s ease;}
-
-.tag:hover{
-     transform:translate(-50%,-50%) scale(1.1);
-     box-shadow:0 4px 12px rgba(0,0,0,.4);
-     border-color:#c2185b;}
-
-.tag-icon{
-     font-size:18px;
-     color:#e91e63;
-     line-height:1;
-     user-select:none;
-     pointer-events:none;}
-
-.tag:hover .tag-icon{
-     color:#c2185b;}
-
-/* Fallback for tags without icons */
-.tag:not(:has(.tag-icon)){
-     background:#e91e63;}
+     pointer-events:auto}
 
 /* --- sidebar --- */
 #sidebar{position:fixed;top:0;right:-400px;width:380px;height:100%;
